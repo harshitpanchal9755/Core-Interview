@@ -14,7 +14,7 @@ public class CalenderDate30 {
 			c.add(Calendar.DATE, 30);
 			
 			SimpleDateFormat sdf = new SimpleDateFormat("dd-MM-yyyy");
-			System.out.println(c.getTime());
+			System.out.println(sdf.format(c.getTime()));
 		}
 	}
 

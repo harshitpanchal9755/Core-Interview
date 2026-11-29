@@ -4,7 +4,7 @@ public class SecondHigest {
 	
 	public static void main(String[] args) {
 		
-		int[] arr = {8, 3, 10, 15, 20};
+		int[] arr = {100, 8, 3, 10, 15, 20};
 		
 		int s = 0;
 		int f = 0;
@@ -17,10 +17,9 @@ public class SecondHigest {
 				
 				f = arr[i];
 				
-			}
+			} else if(arr[i] > s && arr[i] < f) {
+				s = arr[i];
 			
-			if(s < arr[i] && f > arr[i]) {
-				s = f;
 			}
 		}
 		

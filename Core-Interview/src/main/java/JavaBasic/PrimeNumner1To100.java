@@ -4,7 +4,7 @@ public class PrimeNumner1To100 {
 	
 	public static void main(String[] args) {
 		
-		for(int num = 2; num <= 10; num++) {
+		for(int num = 2; num <= 100; num++) {
 			
 			int count = 0;
 			

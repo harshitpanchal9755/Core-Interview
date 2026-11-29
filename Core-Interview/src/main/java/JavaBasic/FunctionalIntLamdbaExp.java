@@ -4,7 +4,7 @@ public class FunctionalIntLamdbaExp {
 	
 	public static void main(String[] args) {
 		
-		FunctionalInterface f = (a,b) -> {
+		FunctionalInt f = (a,b) -> {
 			return a+b;
 		};
 		

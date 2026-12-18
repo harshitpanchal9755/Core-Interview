@@ -7,7 +7,7 @@ public class TestAccount {
 		Account a = new Account();
 		
 		a.deposit(5000);
-		a.withdraw(10000);
+		a.withdraw(2000);
 	}
 
 }

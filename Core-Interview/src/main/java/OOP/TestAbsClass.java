@@ -18,7 +18,8 @@ public class TestAbsClass extends AbstractClass {
 		TestAbsClass abs = new TestAbsClass("rishab");
 		
 		abs.show();
-		AbstractClass.simple();
+		AbstractClass.simple();// static method class name se call hota hai 
+		
 		
 	}
 
